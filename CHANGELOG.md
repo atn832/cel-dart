@@ -1,3 +1,7 @@
+## 0.6.2
+
+Broadened `equatable` dependency constraint to support `^3.0.0` ([PR-18](https://github.com/atn832/cel-dart/pull/18)). Thank you [nmloc](https://github.com/nmloc)!
+
 ## 0.6.1
 
 Throw `FormatException` on syntax and lexer errors instead of recovering ([PR-16](https://github.com/atn832/cel-dart/pull/16)). Thank you [leoafarias](https://github.com/leoafarias)!
